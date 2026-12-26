@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Calculator</h2>
+
+<input type="number" id="a" placeholder="Enter first number">
+
+<br><br>
+
+<input type="number" id="b" placeholder="Enter second number">
+
+<br><br>
+
+<button onclick="addNumbers()">Add</button>
+
+<p id="result"></p>
+
+<script>
+function addNumbers() {
+
+    let a = Number(document.getElementById("a").value);
+    let b = Number(document.getElementById("b").value);
+
+    let sum = a + b;
+
+    document.getElementById("result").innerHTML = "Total = " + sum;
+    console.log("Total =", sum);
+}
+</script>
+
+</body>
+</html>

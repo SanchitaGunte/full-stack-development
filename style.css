@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+section {
+    padding: 30px;
+    margin: 10px;
+}
+
+h2 {
+    color: navy;
+}
+
+#about {
+    background-color: lightgray;
+    text-align: center;
+}
+
+#education {
+    background-color: #f2f2f2;
+}
+
+#skills {
+    background-color: white;
+}
+
+
+#projects {
+    background-color: lightgray;
+}
+
+#contact {
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+@media screen and (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+}

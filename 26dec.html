@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Calculator</h2>
+    <button onclick="addNumbers()">Add Number</button>
+    <p id="result"></p>
+    <script>
+      function addNumbers(){
+        let a =10;
+        let b =20;
+        let sum =a+b;
+        document.getElementById("result").innerHTML = 
+        "Total =" +sum;
+        console.log("Total =", sum);
+      }
+    </script>
+  </body>
+</html>
